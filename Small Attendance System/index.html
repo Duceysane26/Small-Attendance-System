@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Halbeeg Primary And Secondary School - Attendance</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header>
+    <h1>🟢 Halbeeg Primary And Secondary School</h1>
+    <p>Daily Attendance System</p>
+    <div class="date-controls">
+      <button id="prevDay">‹</button>
+      <input type="date" id="attDate">
+      <button id="nextDay">›</button>
+      <button id="todayBtn">Today</button>
+    </div>
+  </header>
+
+  <section class="top">
+    <div class="add-student">
+      <input type="text" id="studentName" placeholder="Student name">
+      <input type="text" id="studentRoll" placeholder="Roll (optional)">
+      <button id="addStudentBtn">Add Student</button>
+    </div>
+
+    <div class="stats">
+      <div class="stat total">Total<br><span id="total">0</span></div>
+      <div class="stat present">Present<br><span id="presentCount">0</span></div>
+      <div class="stat absent">Absent<br><span id="absentCount">0</span></div>
+      <div class="stat late">Late<br><span id="lateCount">0</span></div>
+    </div>
+  </section>
+
+  <section class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>#</th><th>Name</th><th>Roll</th><th>Status</th><th>Actions</th></tr>
+      </thead>
+      <tbody id="studentsTbody"></tbody>
+    </table>
+  </section>
+
+  <footer>
+    <button id="clearDate">Clear This Date</button>
+    <button id="clearAll">Clear All Data</button>
+    <button id="exportCsv">Export CSV (This Date)</button>
+  </footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
